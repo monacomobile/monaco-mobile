@@ -1,0 +1,167 @@
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#f5f5f5;
+}
+
+header{
+    background:#000;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+nav{
+    background:white;
+    text-align:center;
+    padding:15px;
+}
+
+nav a{
+    text-decoration:none;
+    color:black;
+    margin:15px;
+    font-weight:bold;
+}
+
+section{
+    padding:20px;
+}
+
+.carte{
+    background:white;
+    border-radius:12px;
+    padding:15px;
+    margin:15px;
+    box-shadow:0 2px 10px rgba(0,0,0,.15);
+}
+.top-bar{
+    background:#111;
+    color:white;
+    padding:10px;
+    font-size:14px;
+}
+
+.hero{
+    background: linear-gradient(rgba(0,0,0,0.75),rgba(0,0,0,0.75)),
+    url("images/magasin.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1{
+    font-size:40px;
+    margin:0;
+}
+
+.hero p{
+    font-size:20px;
+    margin:15px 0;
+}
+
+.hero button{
+    padding:12px 20px;
+    margin:10px;
+    border:none;
+    border-radius:8px;
+    font-weight:bold;
+}
+.recherche{
+    text-align:center;
+    padding:20px;
+    background:white;
+}
+
+.recherche input{
+    width:90%;
+    max-width:400px;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:30px;
+    font-size:16px;
+}
+.categories{
+    padding:20px;
+}
+
+.cards{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+}
+
+.card{
+    background:white;
+    width:150px;
+    border-radius:15px;
+    padding:20px;
+    text-align:center;
+    box-shadow:0 4px 10px rgba(0,0,0,.15);
+}
+
+.card:hover{
+    transform:scale(1.05);
+    transition:.3s;
+}
+button{
+    background:black;
+    color:white;
+    border:none;
+    padding:10px 18px;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+button:hover{
+    background:#333;
+}
+.logo{
+    width:120px;
+    height:120px;
+    object-fit:contain;
+    display:block;
+    margin:30px auto 20px;
+    border-radius:20px;
+}
+.categories{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+padding:20px;
+}
+
+.card{
+background:white;
+width:170px;
+padding:25px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+transition:.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+.card h3{
+margin-top:10px;
+}
+
+.card p{
+color:#666;
+}
+.phone-img{
+    width:220px;
+    height:220px;
+    object-fit:cover;
+    border-radius:15px;
+    display:block;
+    margin:0 auto 20px;
+}
